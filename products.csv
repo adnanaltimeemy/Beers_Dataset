@@ -1,0 +1,211 @@
+product_id,brewery_id,product_name,style,abv,packaging,primary_hop,yeast,base_malt,style_popularity_index,is_core_range,launch_year
+PRD_E6GBPS,BR_US_XAJI0Y,Golden Stout,Stout,8.3,Bottle 330ml,Saaz,German Lager,Wheat malt,1.2,True,2020
+PRD_4ZKLOO,BR_US_XAJI0Y,Bright Saison,Saison,7.4,Can 440ml,Simcoe,English Ale,Wheat malt,0.95,False,2015
+PRD_UO4KH2,BR_US_XAJI0Y,Crisp Porter,Porter,6.7,Bottle 330ml,Tettnang,Weizen,Wheat malt,0.95,False,2025
+PRD_62GDSW,BR_US_XAJI0Y,Hazy Amber Ale,Amber Ale,4.9,Can 440ml,Mosaic,English Ale,Caramel malt,0.95,True,2014
+PRD_B9W1Q5,BR_US_XAJI0Y,Crisp Pilsner,Pilsner,4.8,Bottle 330ml,Saaz,Belgian Saison,Caramel malt,0.95,True,2014
+PRD_Y6452H,BR_US_XAJI0Y,Midnight Saison,Saison,7.3,Bottle 500ml,East Kent Goldings,American Ale,Roasted barley,0.95,True,2024
+PRD_2Y9V86,BR_US_XAJI0Y,Midnight Kölsch,Kölsch,5.0,Bottle 330ml,Fuggles,Kveik,Wheat malt,0.95,True,2024
+PRD_IW1SWJ,BR_US_DIVUZZ,Hazy Amber Ale,Amber Ale,5.1,Draft (Keg),Hallertau Mittelfrüh,English Ale,Munich malt,0.95,False,2012
+PRD_FNFHOL,BR_US_DIVUZZ,Crisp Kölsch,Kölsch,4.8,Can 473ml,Fuggles,American Ale,Pale malt,0.95,False,2010
+PRD_5UR7KO,BR_US_DIVUZZ,Hazy Sour,Sour,5.1,Can 473ml,Saaz,Weizen,Pale malt,1.2,True,2022
+PRD_Y20479,BR_US_DIVUZZ,Velvet IPA,IPA,7.0,Bottle 330ml,Citra,Weizen,Roasted barley,1.2,True,2023
+PRD_5GJLQM,BR_US_DIVUZZ,Golden Kölsch,Kölsch,4.8,Can 473ml,Hallertau Mittelfrüh,Weizen,Munich malt,0.95,False,2011
+PRD_X2X18H,BR_US_3A3ZMF,Crisp Hefeweizen,Hefeweizen,5.3,Draft (Keg),Simcoe,English Ale,Pale malt,0.95,False,2016
+PRD_Z1GV0E,BR_US_3A3ZMF,Golden Pale Ale,Pale Ale,5.9,Can 330ml,Hallertau Mittelfrüh,American Ale,Roasted barley,1.2,False,2022
+PRD_7HV3IZ,BR_US_3A3ZMF,Hazy Session IPA,Session IPA,4.4,Can 440ml,Mosaic,Kveik,Pilsner malt,1.2,False,2021
+PRD_SM43D8,BR_US_3A3ZMF,Crisp Helles,Helles,4.9,Bottle 500ml,East Kent Goldings,Belgian Saison,Pale malt,0.95,False,2018
+PRD_3TRP0J,BR_US_3A3ZMF,Midnight Porter,Porter,6.9,Can 330ml,Mosaic,German Lager,Wheat malt,0.95,False,2022
+PRD_RLRMJK,BR_US_MMJBQE,Velvet Pilsner,Pilsner,5.2,Bottle 330ml,Hallertau Mittelfrüh,Kveik,Pilsner malt,0.95,True,2017
+PRD_OTIRZQ,BR_US_MMJBQE,Crisp Lager,Lager,5.1,Draft (Keg),Mosaic,German Lager,Pale malt,0.95,True,2021
+PRD_TM9TMQ,BR_US_MMJBQE,Bright Pale Ale,Pale Ale,5.0,Can 440ml,Hallertau Mittelfrüh,English Ale,Pilsner malt,1.2,True,2015
+PRD_HR09SK,BR_US_MMJBQE,Hazy Hefeweizen,Hefeweizen,4.9,Draft (Keg),Saaz,German Lager,Pale malt,0.95,True,2014
+PRD_BBK7W1,BR_US_MMJBQE,Crisp Dunkel,Dunkel,5.0,Draft (Keg),Citra,Kveik,Munich malt,0.95,True,2015
+PRD_7R3OCW,BR_US_UZBIKC,Hazy Dunkel,Dunkel,4.6,Draft (Keg),Simcoe,English Ale,Roasted barley,0.95,True,2013
+PRD_1V2ISQ,BR_US_UZBIKC,Hazy Stout,Stout,7.0,Can 473ml,Hallertau Mittelfrüh,Kveik,Wheat malt,1.2,True,2013
+PRD_HHXFGC,BR_US_UZBIKC,Velvet Amber Ale,Amber Ale,5.4,Draft (Keg),Fuggles,Weizen,Caramel malt,0.95,True,2017
+PRD_K4CIJ2,BR_US_WNNHJ7,Velvet Lager,Lager,4.5,Bottle 330ml,Saaz,Weizen,Pilsner malt,0.95,True,2018
+PRD_FC2V37,BR_US_WNNHJ7,Hazy Sour,Sour,5.7,Can 473ml,Mosaic,Weizen,Caramel malt,1.2,True,2025
+PRD_CBPLJD,BR_US_WNNHJ7,Velvet Pale Ale,Pale Ale,4.8,Bottle 500ml,Citra,Belgian Saison,Munich malt,1.2,True,2025
+PRD_X6GVWR,BR_US_WNNHJ7,Hazy Stout,Stout,6.1,Draft (Keg),East Kent Goldings,German Lager,Wheat malt,1.2,True,2015
+PRD_ORXO1B,BR_US_WNNHJ7,Golden IPA,IPA,7.5,Draft (Keg),Tettnang,German Lager,Munich malt,1.2,True,2010
+PRD_TOGN1W,BR_US_FN9XUY,Midnight Sour,Sour,6.3,Draft (Keg),Saaz,German Lager,Roasted barley,1.2,True,2025
+PRD_BW2ZLA,BR_US_FN9XUY,Crisp Helles,Helles,5.5,Can 473ml,Mosaic,English Ale,Pilsner malt,0.95,False,2014
+PRD_7KZORQ,BR_US_FN9XUY,Velvet Pale Ale,Pale Ale,5.4,Can 473ml,Simcoe,Weizen,Pale malt,1.2,True,2012
+PRD_14M2JA,BR_US_FN9XUY,Bright Dunkel,Dunkel,5.0,Bottle 500ml,Hallertau Mittelfrüh,Kveik,Roasted barley,0.95,True,2024
+PRD_RL1N75,BR_US_FN9XUY,Midnight Stout,Stout,8.0,Bottle 500ml,Saaz,Kveik,Wheat malt,1.2,True,2011
+PRD_0Z3NX3,BR_US_FN9XUY,Velvet IPA,IPA,7.4,Can 330ml,East Kent Goldings,American Ale,Pale malt,1.2,True,2013
+PRD_4D6AF5,BR_US_FN9XUY,Hazy Sour,Sour,5.6,Can 330ml,Mosaic,Weizen,Munich malt,1.2,True,2012
+PRD_LYT8W5,BR_US_FN9XUY,Midnight Sour,Sour,5.6,Can 473ml,Citra,Kveik,Pilsner malt,1.2,True,2017
+PRD_PDW5PY,BR_US_OC6UZH,Hazy Helles,Helles,5.1,Draft (Keg),Citra,German Lager,Pilsner malt,0.95,True,2014
+PRD_TU2GC5,BR_US_OC6UZH,Midnight Hefeweizen,Hefeweizen,5.0,Bottle 330ml,Saaz,Weizen,Roasted barley,0.95,False,2018
+PRD_JA26YF,BR_US_OC6UZH,Bright Pale Ale,Pale Ale,6.0,Can 473ml,Tettnang,Kveik,Munich malt,1.2,False,2018
+PRD_4HNRIU,BR_US_OC6UZH,Golden Pale Ale,Pale Ale,6.0,Bottle 330ml,Hallertau Mittelfrüh,Belgian Saison,Munich malt,1.2,False,2022
+PRD_A52960,BR_US_OC6UZH,Midnight Dunkel,Dunkel,5.2,Can 440ml,Saaz,Kveik,Munich malt,0.95,False,2018
+PRD_11YEDW,BR_US_OC6UZH,Velvet Saison,Saison,6.2,Draft (Keg),Hallertau Mittelfrüh,Weizen,Pilsner malt,0.95,True,2012
+PRD_K0GET8,BR_US_OC6UZH,Crisp Witbier,Witbier,5.8,Bottle 330ml,Hallertau Mittelfrüh,English Ale,Munich malt,0.95,True,2020
+PRD_E8F840,BR_US_OC6UZH,Golden Amber Ale,Amber Ale,5.0,Can 473ml,Tettnang,American Ale,Wheat malt,0.95,True,2024
+PRD_0JNWNY,BR_US_F0T0PV,Hazy Saison,Saison,7.3,Can 473ml,Citra,Kveik,Roasted barley,0.95,True,2012
+PRD_36KOF8,BR_US_F0T0PV,Midnight Saison,Saison,7.3,Can 440ml,East Kent Goldings,American Ale,Pilsner malt,0.95,True,2022
+PRD_N8ZTV0,BR_US_F0T0PV,Crisp Pale Ale,Pale Ale,5.9,Can 473ml,Mosaic,Weizen,Roasted barley,1.2,True,2011
+PRD_NP84DY,BR_US_F0T0PV,Hazy Lager,Lager,4.4,Bottle 330ml,Tettnang,American Ale,Wheat malt,0.95,True,2024
+PRD_XXVA2I,BR_US_F0T0PV,Midnight Helles,Helles,5.2,Can 330ml,Saaz,American Ale,Roasted barley,0.95,True,2020
+PRD_6A4FEJ,BR_US_DBDW2P,Midnight Amber Ale,Amber Ale,4.5,Can 330ml,Mosaic,Belgian Saison,Pilsner malt,0.95,True,2020
+PRD_GB0S0R,BR_US_DBDW2P,Midnight Pilsner,Pilsner,5.2,Can 440ml,Mosaic,Weizen,Roasted barley,0.95,True,2019
+PRD_XB94PD,BR_US_DBDW2P,Hazy Pale Ale,Pale Ale,5.5,Bottle 500ml,East Kent Goldings,American Ale,Pilsner malt,1.2,True,2014
+PRD_WVZNVK,BR_US_DBDW2P,Golden Dunkel,Dunkel,5.4,Bottle 330ml,Fuggles,American Ale,Caramel malt,0.95,False,2016
+PRD_5O3O0L,BR_US_T84AZY,Bright Pale Ale,Pale Ale,5.9,Can 440ml,Hallertau Mittelfrüh,German Lager,Pale malt,1.2,True,2012
+PRD_DP0NEC,BR_US_T84AZY,Crisp Sour,Sour,4.9,Bottle 330ml,Tettnang,Belgian Saison,Pilsner malt,1.2,False,2023
+PRD_6BKLDS,BR_US_T84AZY,Hazy Sour,Sour,6.1,Can 330ml,East Kent Goldings,English Ale,Pilsner malt,1.2,True,2013
+PRD_KIPU1W,BR_US_T84AZY,Bright Amber Ale,Amber Ale,5.0,Bottle 500ml,Citra,Kveik,Caramel malt,0.95,True,2018
+PRD_17MGFX,BR_US_T84AZY,Golden Lager,Lager,4.3,Draft (Keg),Simcoe,Belgian Saison,Caramel malt,0.95,False,2016
+PRD_PMNZ1U,BR_US_T84AZY,Velvet Session IPA,Session IPA,3.9,Draft (Keg),Citra,English Ale,Pale malt,1.2,True,2018
+PRD_PVOHSM,BR_US_PQ85JS,Velvet Saison,Saison,6.5,Draft (Keg),Hallertau Mittelfrüh,Belgian Saison,Caramel malt,0.95,False,2019
+PRD_H9BH81,BR_US_PQ85JS,Golden Pilsner,Pilsner,4.8,Can 440ml,Hallertau Mittelfrüh,German Lager,Pilsner malt,0.95,True,2015
+PRD_NZS43C,BR_US_PQ85JS,Crisp Kölsch,Kölsch,5.1,Bottle 500ml,Citra,Weizen,Pilsner malt,0.95,True,2023
+PRD_OXKO8G,BR_US_PQ85JS,Golden Porter,Porter,6.1,Bottle 330ml,East Kent Goldings,Belgian Saison,Munich malt,0.95,True,2017
+PRD_VSOLML,BR_US_PQ85JS,Golden Session IPA,Session IPA,4.4,Can 330ml,Mosaic,Kveik,Caramel malt,1.2,True,2021
+PRD_033IFH,BR_US_PQ85JS,Midnight IPA,IPA,7.4,Bottle 330ml,Simcoe,Belgian Saison,Pilsner malt,1.2,False,2025
+PRD_UUY5X9,BR_UK_4SHNF8,Golden Amber Ale,Amber Ale,5.4,Can 440ml,Tettnang,English Ale,Wheat malt,0.95,False,2019
+PRD_JCSLQC,BR_UK_4SHNF8,Velvet Amber Ale,Amber Ale,5.7,Can 440ml,Mosaic,Belgian Saison,Pilsner malt,0.95,True,2024
+PRD_T26Q3X,BR_UK_4SHNF8,Golden Porter,Porter,6.1,Can 440ml,East Kent Goldings,Kveik,Pale malt,1.1,True,2012
+PRD_XBZ9SV,BR_UK_4SHNF8,Crisp Stout,Stout,7.7,Can 440ml,Tettnang,German Lager,Wheat malt,1.1,False,2011
+PRD_WMLUNJ,BR_UK_4SHNF8,Velvet Amber Ale,Amber Ale,5.8,Bottle 500ml,Simcoe,German Lager,Pilsner malt,0.95,True,2019
+PRD_ZOV7LN,BR_UK_4SHNF8,Bright Saison,Saison,7.5,Can 440ml,Simcoe,Belgian Saison,Caramel malt,0.95,False,2012
+PRD_PNNGH8,BR_UK_EN93II,Midnight Saison,Saison,5.7,Can 473ml,Saaz,English Ale,Pale malt,0.95,True,2011
+PRD_M1ENF3,BR_UK_EN93II,Golden Saison,Saison,6.3,Bottle 330ml,Simcoe,Belgian Saison,Wheat malt,0.95,False,2017
+PRD_V12II8,BR_UK_EN93II,Velvet Pale Ale,Pale Ale,6.0,Can 473ml,Saaz,German Lager,Caramel malt,1.1,True,2019
+PRD_NS832E,BR_UK_EN93II,Hazy Amber Ale,Amber Ale,5.6,Can 440ml,Citra,Belgian Saison,Wheat malt,0.95,True,2013
+PRD_DFQS3D,BR_UK_EN93II,Crisp Dunkel,Dunkel,4.6,Can 330ml,East Kent Goldings,German Lager,Pilsner malt,0.95,False,2021
+PRD_NCILDZ,BR_UK_EN93II,Hazy Hefeweizen,Hefeweizen,5.5,Can 440ml,Simcoe,English Ale,Pilsner malt,0.95,True,2014
+PRD_ZQACJ4,BR_UK_EN93II,Midnight Amber Ale,Amber Ale,5.1,Bottle 330ml,Fuggles,American Ale,Munich malt,0.95,True,2017
+PRD_XWC4RT,BR_UK_EN93II,Hazy Session IPA,Session IPA,4.3,Bottle 500ml,Saaz,Belgian Saison,Pale malt,0.95,False,2021
+PRD_OXD9CS,BR_UK_9TEX8F,Golden Porter,Porter,6.6,Bottle 330ml,Citra,Weizen,Wheat malt,1.1,True,2018
+PRD_A2M0W1,BR_UK_9TEX8F,Hazy Lager,Lager,4.9,Bottle 500ml,Tettnang,English Ale,Pilsner malt,1.1,False,2015
+PRD_2QZW3C,BR_UK_9TEX8F,Golden Sour,Sour,6.0,Can 473ml,Citra,German Lager,Pale malt,0.95,True,2020
+PRD_LO3RBX,BR_UK_9TEX8F,Hazy Witbier,Witbier,4.9,Can 440ml,Tettnang,American Ale,Caramel malt,0.95,True,2023
+PRD_P8MGYN,BR_UK_ZOYN6Q,Crisp Lager,Lager,4.3,Bottle 330ml,Hallertau Mittelfrüh,American Ale,Caramel malt,1.1,False,2015
+PRD_KDLKQZ,BR_UK_ZOYN6Q,Golden Stout,Stout,7.5,Can 330ml,East Kent Goldings,German Lager,Wheat malt,1.1,True,2023
+PRD_X2CYOS,BR_UK_ZOYN6Q,Velvet Dunkel,Dunkel,5.2,Bottle 500ml,Simcoe,American Ale,Pale malt,0.95,True,2011
+PRD_C2NNUV,BR_UK_ZOYN6Q,Crisp Kölsch,Kölsch,5.0,Bottle 500ml,East Kent Goldings,German Lager,Munich malt,0.95,False,2014
+PRD_NLK8AG,BR_UK_ZOYN6Q,Hazy Stout,Stout,7.7,Bottle 330ml,Fuggles,Kveik,Pilsner malt,1.1,False,2024
+PRD_9K6RE4,BR_UK_ZOYN6Q,Golden Hefeweizen,Hefeweizen,5.4,Can 473ml,Simcoe,Belgian Saison,Wheat malt,0.95,True,2021
+PRD_TKKFZZ,BR_UK_VIHCWI,Golden Helles,Helles,5.5,Can 330ml,Tettnang,Kveik,Pale malt,0.95,True,2017
+PRD_RMUQ9E,BR_UK_VIHCWI,Bright Amber Ale,Amber Ale,5.9,Draft (Keg),Mosaic,German Lager,Wheat malt,0.95,False,2023
+PRD_OUELCQ,BR_UK_VIHCWI,Bright Amber Ale,Amber Ale,5.7,Bottle 330ml,Tettnang,English Ale,Roasted barley,0.95,True,2023
+PRD_6BEFFL,BR_UK_VIHCWI,Hazy Stout,Stout,8.0,Bottle 500ml,Saaz,German Lager,Roasted barley,1.1,True,2016
+PRD_8JWWDX,BR_UK_VIHCWI,Velvet Saison,Saison,6.9,Bottle 330ml,Simcoe,English Ale,Caramel malt,0.95,False,2020
+PRD_7B5C81,BR_UK_VIHCWI,Velvet Sour,Sour,5.6,Can 440ml,Saaz,Kveik,Wheat malt,0.95,True,2019
+PRD_8R2YKC,BR_UK_VIHCWI,Crisp Saison,Saison,6.4,Draft (Keg),Simcoe,Weizen,Wheat malt,0.95,True,2014
+PRD_5L9MO1,BR_UK_VIHCWI,Crisp IPA,IPA,6.2,Bottle 330ml,Mosaic,German Lager,Pale malt,1.1,True,2017
+PRD_B85P86,BR_UK_KRT05U,Crisp Helles,Helles,5.5,Can 440ml,Tettnang,English Ale,Pale malt,0.95,True,2025
+PRD_LA8S8H,BR_UK_KRT05U,Crisp Witbier,Witbier,5.3,Can 440ml,Citra,American Ale,Munich malt,0.95,False,2025
+PRD_T4P501,BR_UK_KRT05U,Velvet Dunkel,Dunkel,5.1,Can 440ml,Citra,Weizen,Pilsner malt,0.95,True,2019
+PRD_NQT3WV,BR_UK_KRT05U,Hazy Helles,Helles,5.2,Can 330ml,Mosaic,Weizen,Munich malt,0.95,True,2014
+PRD_SSBELR,BR_UK_DPPQ0Y,Midnight Porter,Porter,5.8,Can 473ml,Simcoe,Kveik,Roasted barley,1.1,False,2020
+PRD_OW4VSS,BR_UK_DPPQ0Y,Hazy Kölsch,Kölsch,4.7,Can 473ml,Hallertau Mittelfrüh,Weizen,Pilsner malt,0.95,True,2023
+PRD_L65WVJ,BR_UK_DPPQ0Y,Velvet Porter,Porter,6.2,Bottle 500ml,Saaz,Belgian Saison,Pilsner malt,1.1,False,2022
+PRD_3IUZGP,BR_UK_DPPQ0Y,Midnight Kölsch,Kölsch,4.8,Can 473ml,Simcoe,Weizen,Caramel malt,0.95,False,2025
+PRD_CEHLXS,BR_UK_2DGTFG,Hazy Lager,Lager,4.9,Can 440ml,Simcoe,Weizen,Roasted barley,1.1,False,2018
+PRD_R8KK79,BR_UK_2DGTFG,Crisp Porter,Porter,5.8,Can 440ml,Saaz,Belgian Saison,Caramel malt,1.1,True,2018
+PRD_EYN938,BR_UK_2DGTFG,Bright Dunkel,Dunkel,4.6,Can 330ml,Hallertau Mittelfrüh,American Ale,Munich malt,0.95,True,2018
+PRD_RHT7ZE,BR_UK_2DGTFG,Bright Lager,Lager,5.4,Bottle 330ml,Saaz,English Ale,Pilsner malt,1.1,True,2017
+PRD_DLRYE8,BR_UK_2DGTFG,Crisp Pilsner,Pilsner,5.0,Can 330ml,Fuggles,Belgian Saison,Wheat malt,0.95,True,2020
+PRD_X6DUT0,BR_UK_2DGTFG,Golden Dunkel,Dunkel,5.6,Draft (Keg),Simcoe,Weizen,Pale malt,0.95,True,2025
+PRD_7875AU,BR_UK_2DGTFG,Bright Kölsch,Kölsch,4.9,Draft (Keg),Tettnang,German Lager,Wheat malt,0.95,True,2014
+PRD_SJ3L0X,BR_UK_2DGTFG,Hazy Sour,Sour,6.0,Bottle 500ml,Simcoe,American Ale,Caramel malt,0.95,False,2016
+PRD_463SDY,BR_UK_B94874,Midnight Porter,Porter,5.0,Can 330ml,Simcoe,Weizen,Munich malt,1.1,True,2017
+PRD_18K0AX,BR_UK_B94874,Golden Pale Ale,Pale Ale,5.4,Bottle 500ml,Saaz,American Ale,Caramel malt,1.1,True,2022
+PRD_S6ZLE6,BR_UK_B94874,Midnight Saison,Saison,7.4,Can 440ml,Tettnang,Kveik,Pale malt,0.95,True,2014
+PRD_0VOTQT,BR_UK_B94874,Velvet Pale Ale,Pale Ale,5.8,Bottle 500ml,Saaz,English Ale,Caramel malt,1.1,True,2024
+PRD_N7E36H,BR_UK_56FAO7,Velvet Lager,Lager,4.8,Bottle 330ml,Simcoe,English Ale,Munich malt,1.1,False,2016
+PRD_UDS3QS,BR_UK_56FAO7,Bright Lager,Lager,5.2,Can 473ml,Citra,Kveik,Wheat malt,1.1,False,2010
+PRD_JAHCPZ,BR_UK_56FAO7,Golden Session IPA,Session IPA,4.1,Bottle 330ml,Citra,American Ale,Wheat malt,0.95,True,2014
+PRD_X08N6Q,BR_UK_56FAO7,Bright Amber Ale,Amber Ale,6.2,Can 473ml,Fuggles,American Ale,Caramel malt,0.95,True,2021
+PRD_GTT0IA,BR_UK_56FAO7,Bright Helles,Helles,5.2,Draft (Keg),Hallertau Mittelfrüh,Weizen,Caramel malt,0.95,False,2022
+PRD_IQFG51,BR_UK_56FAO7,Midnight Sour,Sour,4.5,Draft (Keg),Fuggles,Kveik,Pilsner malt,0.95,True,2011
+PRD_VZB0OI,BR_UK_56FAO7,Hazy Pale Ale,Pale Ale,5.1,Can 330ml,Citra,English Ale,Roasted barley,1.1,False,2020
+PRD_13I59S,BR_UK_FK8UT0,Velvet Porter,Porter,7.4,Can 473ml,Hallertau Mittelfrüh,German Lager,Pilsner malt,1.1,False,2015
+PRD_YUBMXN,BR_UK_FK8UT0,Crisp Saison,Saison,5.8,Bottle 330ml,Tettnang,Belgian Saison,Wheat malt,0.95,True,2015
+PRD_TII4FQ,BR_UK_FK8UT0,Velvet Amber Ale,Amber Ale,4.8,Draft (Keg),Fuggles,Weizen,Roasted barley,0.95,True,2018
+PRD_LCQNT3,BR_UK_FK8UT0,Velvet Hefeweizen,Hefeweizen,5.3,Draft (Keg),Hallertau Mittelfrüh,Weizen,Caramel malt,0.95,True,2016
+PRD_10UR5L,BR_UK_FK8UT0,Golden Amber Ale,Amber Ale,6.0,Draft (Keg),Saaz,English Ale,Caramel malt,0.95,True,2017
+PRD_VH6T1N,BR_UK_FK8UT0,Hazy Lager,Lager,4.9,Bottle 330ml,Tettnang,German Lager,Munich malt,1.1,True,2024
+PRD_201LHL,BR_UK_FK8UT0,Golden Helles,Helles,5.0,Draft (Keg),Saaz,Belgian Saison,Pale malt,0.95,False,2023
+PRD_HIUIT7,BR_UK_CS4CC5,Bright Kölsch,Kölsch,5.0,Can 440ml,Hallertau Mittelfrüh,Weizen,Caramel malt,0.95,True,2015
+PRD_2GZR7T,BR_UK_CS4CC5,Golden Lager,Lager,5.4,Bottle 500ml,Citra,Kveik,Pilsner malt,1.1,False,2011
+PRD_AEWCFH,BR_UK_CS4CC5,Bright Amber Ale,Amber Ale,5.8,Can 473ml,Tettnang,American Ale,Roasted barley,0.95,False,2025
+PRD_RATATJ,BR_UK_CS4CC5,Bright Saison,Saison,6.4,Can 440ml,Citra,Kveik,Caramel malt,0.95,True,2013
+PRD_DFGS3J,BR_UK_CS4CC5,Crisp Witbier,Witbier,5.2,Can 473ml,Mosaic,German Lager,Wheat malt,0.95,False,2017
+PRD_3C9XBO,BR_DE_WPVS7H,Golden Saison,Saison,6.9,Can 473ml,East Kent Goldings,American Ale,Caramel malt,0.95,True,2025
+PRD_P2U4DT,BR_DE_WPVS7H,Velvet Sour,Sour,5.2,Draft (Keg),Saaz,English Ale,Caramel malt,0.95,True,2012
+PRD_76UB7L,BR_DE_WPVS7H,Golden Saison,Saison,6.1,Can 330ml,Simcoe,Belgian Saison,Wheat malt,0.95,False,2017
+PRD_4O6L1F,BR_DE_WPVS7H,Hazy Porter,Porter,5.1,Bottle 500ml,Mosaic,Kveik,Caramel malt,0.95,True,2017
+PRD_CVWV8L,BR_DE_WPVS7H,Midnight Sour,Sour,4.9,Bottle 500ml,Hallertau Mittelfrüh,Weizen,Wheat malt,0.95,True,2023
+PRD_VN1KIC,BR_DE_YKL1CQ,Bright Saison,Saison,5.8,Can 440ml,Simcoe,Weizen,Caramel malt,0.95,True,2020
+PRD_DALMJE,BR_DE_YKL1CQ,Velvet IPA,IPA,6.8,Can 330ml,Fuggles,Weizen,Roasted barley,0.95,True,2010
+PRD_MDVLNK,BR_DE_YKL1CQ,Midnight Helles,Helles,5.2,Can 473ml,Mosaic,Belgian Saison,Roasted barley,1.2,True,2022
+PRD_EKRCPP,BR_DE_YKL1CQ,Midnight Kölsch,Kölsch,5.0,Can 473ml,Mosaic,German Lager,Munich malt,1.2,True,2016
+PRD_EAO4N5,BR_DE_EMCIKP,Velvet Helles,Helles,4.9,Can 473ml,Tettnang,Weizen,Caramel malt,1.2,True,2016
+PRD_L88KZR,BR_DE_EMCIKP,Hazy Pale Ale,Pale Ale,5.8,Bottle 330ml,Saaz,German Lager,Wheat malt,0.95,True,2021
+PRD_7H9G1A,BR_DE_EMCIKP,Crisp Helles,Helles,5.4,Bottle 500ml,East Kent Goldings,Belgian Saison,Pale malt,1.2,False,2012
+PRD_42YFKJ,BR_DE_EMCIKP,Crisp Sour,Sour,6.5,Can 330ml,Fuggles,Weizen,Pilsner malt,0.95,True,2022
+PRD_S7YT2M,BR_DE_EMCIKP,Bright Stout,Stout,7.3,Bottle 330ml,Mosaic,American Ale,Pale malt,0.95,True,2011
+PRD_9YO18P,BR_DE_EMCIKP,Velvet Porter,Porter,6.9,Draft (Keg),Mosaic,German Lager,Pale malt,0.95,False,2017
+PRD_O1VSMA,BR_DE_YT7D5J,Golden IPA,IPA,7.2,Draft (Keg),Hallertau Mittelfrüh,Weizen,Pilsner malt,0.95,False,2014
+PRD_LQHRRP,BR_DE_YT7D5J,Hazy IPA,IPA,6.1,Bottle 500ml,East Kent Goldings,German Lager,Pilsner malt,0.95,False,2013
+PRD_4XYF9I,BR_DE_YT7D5J,Crisp Pilsner,Pilsner,5.2,Can 330ml,Simcoe,German Lager,Roasted barley,1.2,True,2022
+PRD_GXPBWH,BR_DE_YT7D5J,Bright Saison,Saison,5.9,Bottle 330ml,Fuggles,Weizen,Pilsner malt,0.95,True,2012
+PRD_D5GLQJ,BR_DE_YT7D5J,Velvet Porter,Porter,6.0,Can 473ml,Tettnang,Kveik,Wheat malt,0.95,True,2021
+PRD_4W3ZKW,BR_DE_YT7D5J,Midnight IPA,IPA,6.5,Draft (Keg),Simcoe,German Lager,Pilsner malt,0.95,True,2021
+PRD_SPENGW,BR_DE_KHMY4S,Crisp Kölsch,Kölsch,4.7,Bottle 500ml,Simcoe,Kveik,Pale malt,1.2,True,2020
+PRD_QBMAE3,BR_DE_KHMY4S,Crisp Sour,Sour,5.0,Bottle 330ml,East Kent Goldings,Weizen,Caramel malt,0.95,True,2025
+PRD_CB1KJT,BR_DE_KHMY4S,Crisp Kölsch,Kölsch,4.9,Can 330ml,East Kent Goldings,Kveik,Caramel malt,1.2,True,2013
+PRD_13N3BZ,BR_DE_KHMY4S,Bright Dunkel,Dunkel,5.4,Bottle 330ml,Saaz,Weizen,Pilsner malt,1.2,True,2019
+PRD_9QM3P9,BR_DE_KHMY4S,Bright Sour,Sour,4.9,Can 330ml,Saaz,Belgian Saison,Roasted barley,0.95,False,2023
+PRD_W232UT,BR_DE_KHMY4S,Hazy Kölsch,Kölsch,4.7,Bottle 330ml,Simcoe,German Lager,Caramel malt,1.2,True,2013
+PRD_82795E,BR_DE_KHMY4S,Hazy Kölsch,Kölsch,5.1,Can 330ml,Saaz,English Ale,Caramel malt,1.2,False,2022
+PRD_FWWNC2,BR_DE_KHMY4S,Hazy Pale Ale,Pale Ale,5.6,Draft (Keg),Fuggles,Kveik,Caramel malt,0.95,True,2024
+PRD_U54D8W,BR_DE_3BME9F,Crisp IPA,IPA,6.3,Bottle 500ml,Tettnang,American Ale,Roasted barley,0.95,True,2016
+PRD_J3MUUR,BR_DE_3BME9F,Bright Pale Ale,Pale Ale,5.7,Can 440ml,Citra,American Ale,Pilsner malt,0.95,True,2010
+PRD_7FQ9P9,BR_DE_3BME9F,Golden Helles,Helles,5.3,Can 330ml,Hallertau Mittelfrüh,English Ale,Munich malt,1.2,True,2012
+PRD_XXBW01,BR_DE_3BME9F,Golden IPA,IPA,6.3,Can 473ml,Mosaic,Belgian Saison,Pilsner malt,0.95,True,2014
+PRD_IYAZ39,BR_DE_3BME9F,Midnight Porter,Porter,6.0,Can 473ml,Simcoe,Weizen,Pilsner malt,0.95,False,2013
+PRD_L5E11E,BR_DE_3BME9F,Velvet Helles,Helles,4.8,Bottle 500ml,Simcoe,American Ale,Roasted barley,1.2,False,2015
+PRD_0WFOY4,BR_DE_E8YFBN,Velvet IPA,IPA,7.1,Draft (Keg),Mosaic,English Ale,Pilsner malt,0.95,True,2023
+PRD_2IXIVZ,BR_DE_E8YFBN,Midnight IPA,IPA,6.8,Can 440ml,Citra,Belgian Saison,Munich malt,0.95,False,2016
+PRD_OX22IN,BR_DE_E8YFBN,Golden Lager,Lager,4.9,Can 330ml,East Kent Goldings,Belgian Saison,Roasted barley,1.2,True,2021
+PRD_LN4PTG,BR_DE_E8YFBN,Golden Witbier,Witbier,4.5,Can 473ml,Mosaic,American Ale,Roasted barley,0.95,True,2011
+PRD_C2SWSO,BR_DE_E8YFBN,Velvet Witbier,Witbier,5.2,Bottle 500ml,Fuggles,American Ale,Caramel malt,0.95,True,2018
+PRD_LSH3TO,BR_DE_E8YFBN,Crisp Helles,Helles,5.3,Bottle 500ml,Mosaic,German Lager,Caramel malt,1.2,True,2011
+PRD_7EWBXX,BR_DE_N78BMY,Midnight Helles,Helles,5.3,Can 330ml,Mosaic,American Ale,Caramel malt,1.2,True,2025
+PRD_S2ZGE2,BR_DE_N78BMY,Crisp IPA,IPA,6.4,Can 440ml,Mosaic,American Ale,Munich malt,0.95,True,2018
+PRD_9WRSB4,BR_DE_N78BMY,Golden Lager,Lager,5.4,Can 330ml,Tettnang,English Ale,Munich malt,1.2,False,2013
+PRD_0A4ABN,BR_DE_N78BMY,Bright Hefeweizen,Hefeweizen,5.4,Can 330ml,Simcoe,American Ale,Roasted barley,1.2,True,2017
+PRD_OZJCNS,BR_DE_7IF2GO,Golden Hefeweizen,Hefeweizen,5.6,Draft (Keg),Simcoe,English Ale,Roasted barley,1.2,True,2024
+PRD_K4LTAH,BR_DE_7IF2GO,Midnight Sour,Sour,5.2,Bottle 330ml,Hallertau Mittelfrüh,Belgian Saison,Roasted barley,0.95,False,2025
+PRD_10T2F7,BR_DE_7IF2GO,Bright Amber Ale,Amber Ale,6.2,Draft (Keg),Saaz,Kveik,Munich malt,0.95,True,2020
+PRD_1N0LH9,BR_DE_7IF2GO,Bright Pilsner,Pilsner,4.7,Can 473ml,East Kent Goldings,American Ale,Pale malt,1.2,True,2017
+PRD_4O6Q0U,BR_DE_7IF2GO,Golden Witbier,Witbier,5.3,Bottle 330ml,Simcoe,Belgian Saison,Wheat malt,0.95,True,2023
+PRD_IJL2Z0,BR_DE_J2D54I,Golden Kölsch,Kölsch,5.2,Can 440ml,East Kent Goldings,German Lager,Pale malt,1.2,True,2013
+PRD_DQLEM1,BR_DE_J2D54I,Golden Kölsch,Kölsch,4.6,Can 473ml,Hallertau Mittelfrüh,Weizen,Munich malt,1.2,False,2019
+PRD_ZVH4FZ,BR_DE_J2D54I,Bright Sour,Sour,4.7,Can 440ml,Fuggles,Kveik,Pilsner malt,0.95,True,2010
+PRD_4UTDD2,BR_DE_J2D54I,Midnight Session IPA,Session IPA,4.0,Draft (Keg),Citra,American Ale,Pale malt,0.95,True,2021
+PRD_WXUJ3A,BR_DE_J2D54I,Midnight Saison,Saison,5.7,Draft (Keg),Saaz,Belgian Saison,Wheat malt,0.95,True,2013
+PRD_7B7P0R,BR_DE_J2D54I,Midnight Pilsner,Pilsner,5.1,Can 473ml,Fuggles,English Ale,Munich malt,1.2,True,2018
+PRD_5BWIKO,BR_DE_J2D54I,Hazy Pale Ale,Pale Ale,5.3,Bottle 330ml,East Kent Goldings,American Ale,Pilsner malt,0.95,True,2016
+PRD_5SW229,BR_DE_J2D54I,Crisp Saison,Saison,6.2,Bottle 500ml,Tettnang,Weizen,Roasted barley,0.95,False,2020
+PRD_GLH62C,BR_DE_AGL58K,Midnight Dunkel,Dunkel,4.6,Can 473ml,Tettnang,Kveik,Pale malt,1.2,False,2017
+PRD_T2018U,BR_DE_AGL58K,Midnight Dunkel,Dunkel,5.2,Can 473ml,Tettnang,English Ale,Pale malt,1.2,False,2021
+PRD_VZMUF8,BR_DE_AGL58K,Golden Witbier,Witbier,4.6,Can 473ml,Hallertau Mittelfrüh,English Ale,Wheat malt,0.95,True,2017
+PRD_SA7HEZ,BR_DE_AGL58K,Velvet Pilsner,Pilsner,5.0,Can 440ml,Citra,American Ale,Pale malt,1.2,True,2013
+PRD_SNCZXV,BR_DE_AGL58K,Midnight Sour,Sour,5.8,Can 440ml,Hallertau Mittelfrüh,German Lager,Pale malt,0.95,True,2025
+PRD_LZU6WM,BR_DE_AGL58K,Bright Saison,Saison,6.9,Bottle 500ml,Simcoe,Weizen,Munich malt,0.95,True,2015
+PRD_88O98B,BR_DE_E8G8JD,Bright Pilsner,Pilsner,4.9,Bottle 330ml,Tettnang,Kveik,Pale malt,1.2,True,2014
+PRD_0I9G5D,BR_DE_E8G8JD,Hazy IPA,IPA,6.3,Bottle 500ml,Tettnang,Weizen,Pilsner malt,0.95,False,2012
+PRD_JDAN08,BR_DE_E8G8JD,Velvet IPA,IPA,6.6,Can 473ml,East Kent Goldings,Weizen,Munich malt,0.95,True,2017
+PRD_Q2BAJD,BR_DE_E8G8JD,Bright Kölsch,Kölsch,4.6,Can 440ml,Simcoe,Weizen,Pale malt,1.2,True,2020
+PRD_96ZPXV,BR_DE_E8G8JD,Hazy Porter,Porter,5.5,Can 473ml,Simcoe,American Ale,Pilsner malt,0.95,True,2023
+PRD_T7TXKD,BR_DE_E8G8JD,Hazy Lager,Lager,4.2,Can 473ml,East Kent Goldings,English Ale,Pilsner malt,1.2,True,2019
+PRD_XVHAGK,BR_DE_E8G8JD,Crisp Sour,Sour,5.2,Draft (Keg),East Kent Goldings,American Ale,Munich malt,0.95,False,2018
+PRD_XNNNGB,BR_DE_E8G8JD,Hazy Helles,Helles,5.2,Can 473ml,East Kent Goldings,German Lager,Pale malt,1.2,True,2013

@@ -1,0 +1,8 @@
+technique_id,technique,category,notes
+TECH_001,Dry hopping,Hopping,Late-stage hop additions for aroma; minimal bitterness increase.
+TECH_002,Decoction mash,Mashing,Traditional German method; improves malt depth.
+TECH_003,Cold crashing,Clarification,Lowering temp to drop haze/yeast; improves clarity.
+TECH_004,Open fermentation,Fermentation,Classic for some ales; can influence ester profile.
+TECH_005,Spunding,Carbonation,Natural carbonation under pressure during fermentation.
+TECH_006,Kettle souring,Souring,Souring wort pre-boil using lactobacillus; controllable sourness.
+TECH_007,Step mash,Mashing,Multiple rests; common in lager-focused breweries.
